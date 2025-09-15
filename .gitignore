@@ -1,0 +1,117 @@
+# STM32 Project .gitignore
+
+# Build outputs
+/Objects/
+/Listings/
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.elf
+*.hex
+*.bin
+*.axf
+*.scvd
+
+# Debug files
+*.pdb
+*.idb
+*.ilk
+*.tmp
+*.temp
+
+# MDK-ARM Keil µVision
+*.uvguix.*
+*.uvoptx
+*.uvprojx.bak
+*.plg
+*.tra
+*.dep
+*.bak
+*.OLD
+*.html
+*.htm
+Debug/
+RTE/
+__Packing_Definitions/
+
+# STM32CubeMX temporary files
+*.tmp
+*.bak
+*.ioc.bak
+
+# IAR Workbench
+Debug/
+Release/
+settings/
+*.dep
+*.ewt
+*.ewd
+*.wsdt
+*.dni
+*.wspos
+*.pbd
+*.browse
+*.tag
+*.tmp
+*.elf.txt
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Output of 'npm pack'
+*.tgz
+
+# Dependency directories
+node_modules/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows Installer files
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk

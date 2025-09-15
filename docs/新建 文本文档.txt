@@ -1,0 +1,10 @@
+我现在用cbumeMX生成的代码，
+用了can1的PB8做rx，PB9做TX
+用了can2的PB5做rx，PB6做TX
+和usart1的PA10做RX，PA9做TX,
+timebase用的TIM1，
+GPOP的PF11做 Led_program呼吸灯，一秒一闪，定时器控制，
+
+MCU:STM32F429ZET6 
+裸机
+HAL库

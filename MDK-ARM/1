@@ -1,0 +1,67 @@
+#ifndef PROTOCOL_DEFINES_H
+#define PROTOCOL_DEFINES_H
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+// =============================================================================
+// 共享协议常量定义（所有模块统一使用）
+// =============================================================================
+
+/* ========== 电机控制命令 ========== */
+#define CMD_STOP                0        /* 停止电机 */
+#define CMD_START               1        /* 启动电机 */
+#define CMD_PAUSE               2        /* 暂停运动 */
+#define CMD_RESUME              3        /* 恢复运动 */
+#define CMD_RESET               4        /* 复位电机 */
+#define CMD_HOME                5        /* 回零操作 */
+#define CMD_EMERGENCY_STOP      6        /* 紧急停止 */
+
+/* ========== 工作模式定义 ========== */
+#define MODE_POSITION           1        /* 位置控制模式 */
+#define MODE_VELOCITY           2        /* 速度控制模式 */
+#define MODE_JOG                3        /* 点动模式 */
+#define MODE_HOME               4        /* 回零模式 */
+
+/* ========== 状态定义 ========== */
+#define STATE_STOPPED           0        /* 电机停止 */
+#define STATE_RUNNING           1        /* 电机运行中 */
+#define STATE_PAUSED            2        /* 电机暂停 */
+#define STATE_HOMING            3        /* 回零中 */
+#define STATE_ERROR             4        /* 电机错误 */
+#define STATE_READY             5        /* 准备就绪 */
+
+/* ========== 系统状态定义 ========== */
+#define SYS_INITIALIZING        0        /* 系统初始化中 */
+#define SYS_READY               1        /* 系统就绪 */
+#define SYS_RUNNING             2        /* 系统运行中 */
+#define SYS_ERROR               3        /* 系统错误 */
+#define SYS_STOPPED             4        /* 系统停止 */
+
+/* ========== CANopen状态定义 ========== */
+#define STATE_NOT_READY         0        /* 未准备好 */
+#define STATE_DISABLED          1        /* 禁用 */
+#define STATE_STOPPING          2        /* 停止中 */
+#define STATE_UNKNOWN           255      /* 未知状态 */
+
+/* ========== 错误码定义 ========== */
+#define ERROR_COMMUNICATION     0x0001   /* 通信错误 */
+#define ERROR_MOTOR_FAULT       0x0002   /* 电机故障 */
+
+// =============================================================================
+// 编译时验证（确保定义正确）
+// =============================================================================
+#if CMD_START != 1
+#error "CMD_START must be 1"
+#endif
+
+#if CMD_STOP != 0  
+#error "CMD_STOP must be 0"
+#endif
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* PROTOCOL_DEFINES_H */
